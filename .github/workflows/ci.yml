@@ -69,7 +69,7 @@ jobs:
   # Forge host; native Windows is still experimental, so this job stays on
   # Ubuntu. The build and the executable tests gate the job. The doctest step is
   # advisory because Forge currently mislaunches Cargo's doctest target with a
-  # response file ("no such subcommand @...cargo-argfile...").
+  # response file ("no such subcommand @...cargo-argfile..."): 0xtlt/forge#1313.
   forge:
     runs-on: ubuntu-latest
     steps:
